@@ -1,0 +1,129 @@
+ *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#3a7bd5,#00d2ff);
+animation:bgmove 6s infinite alternate;
+}
+
+/* Background animation */
+@keyframes bgmove{
+0%{background:linear-gradient(135deg,#3a7bd5,#00d2ff);}
+100%{background:linear-gradient(135deg,#00d2ff,#3a7bd5);}
+}
+
+.container{
+width:350px;
+animation:fadeIn 1s ease;
+}
+
+/* Form box animation */
+.form-box{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:slideUp 0.7s ease;
+}
+
+.button-box{
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
+}
+
+.button-box button{
+width:48%;
+padding:10px;
+border:none;
+background:#000408;
+color:white;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* Button hover animation */
+.button-box button:hover{
+background:#9b094dbf;
+transform:scale(1.05);
+}
+
+.form{
+display:none;
+flex-direction:column;
+animation:fadeIn 0.5s ease;
+}
+
+#loginForm{
+display:block;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+transition:0.3s;
+}
+
+/* Input focus animation */
+input:focus{
+border-color:#3a7bd5;
+box-shadow:0 0 5px rgba(58,123,213,0.5);
+outline:none;
+}
+
+.submit{
+margin-top:10px;
+padding:10px;
+background:#00b894;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.submit:hover{
+background:#019874;
+transform:scale(1.05);
+}
+
+h2{
+text-align:center;
+margin-bottom:10px;
+}
+
+/* Animations */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes slideUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
